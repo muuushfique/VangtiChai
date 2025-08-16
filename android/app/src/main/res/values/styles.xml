@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text Sizes -->
+    <dimen name="text_size_large">24sp</dimen>
+    <dimen name="text_size_medium">18sp</dimen>
+    <dimen name="text_size_small">16sp</dimen>
+    <dimen name="text_size_tiny">14sp</dimen>
+    <dimen name="text_size_micro">12sp</dimen>
+    <dimen name="text_size_nano">10sp</dimen>
+    
+    <!-- Landscape Text Sizes -->
+    <dimen name="text_size_landscape_button">18sp</dimen>
+    <dimen name="text_size_landscape_display">16sp</dimen>
+    <dimen name="text_size_landscape_table">10sp</dimen>
+    
+    <!-- Padding Values -->
+    <dimen name="padding_large">16dp</dimen>
+    <dimen name="padding_medium">12dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_tiny">6dp</dimen>
+    <dimen name="padding_micro">4dp</dimen>
+    <dimen name="padding_nano">2dp</dimen>
+    
+    <!-- Margin Values -->
+    <dimen name="margin_large">20dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">12dp</dimen>
+    <dimen name="margin_tiny">8dp</dimen>
+    <dimen name="margin_micro">6dp</dimen>
+    
+    <!-- Border Radius -->
+    <dimen name="border_radius_normal">8dp</dimen>
+    <dimen name="border_radius_small">6dp</dimen>
+    
+    <!-- Grid Spacing -->
+    <dimen name="grid_spacing_normal">10dp</dimen>
+    <dimen name="grid_spacing_compact">6dp</dimen>
+</resources>
